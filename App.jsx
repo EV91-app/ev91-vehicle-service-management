@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 
 const DEFAULT_SCRIPT_URL =
   import.meta.env.VITE_APPS_SCRIPT_URL ||
-  'https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec';
+  'https://script.google.com/macros/s/AKfycbwVANgeLHCiUl9U4isJuzb9vWOVGWJEqhDRWZGHfmVMLTFpjvl4y_JVNBQ_jLNJk954_Q/exec';
 const DEFAULT_API_TOKEN =
   import.meta.env.VITE_API_TOKEN || 'EV91_SERVICE_PORTAL_2026';
 
